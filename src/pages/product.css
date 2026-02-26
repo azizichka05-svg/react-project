@@ -1,0 +1,18 @@
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.filter-btn {
+    background: #fff;
+    border: 1px solid #ff4f79;
+    padding: 0.6rem 1.2rem;
+    margin: 0.3rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-btn:hover {
+    background: #ff4f79;
+    color: #fff;
+}

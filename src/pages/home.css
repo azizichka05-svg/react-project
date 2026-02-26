@@ -1,0 +1,30 @@
+body {
+    background-color: pink;
+}
+.home {
+    color: black;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.home img {
+    width: 400px;
+    height: 400px;
+    margin-left: 400px;
+    margin-top: -300px;
+
+}
+.btn {
+    width: 150px;
+    height: 50px;
+    color: black;
+    font-size: large;
+    border: none;
+    border-radius: 30px;
+    background-color: paleturquoise;
+}
+.content {
+    margin-top: 130px;
+    margin-left: 130px;
+    font-size: 25px;
+}
